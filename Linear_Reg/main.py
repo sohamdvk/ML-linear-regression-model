@@ -75,17 +75,17 @@ def model(X):
 print("-------------------------------------(.)-------------------------------------")
 print()
 
-print("~~THIS MODEL HELPS PREDECTING PROFIT FOR YOUR RESTRAUNT OVER A AREA WITH CERTAIN POPULATION~~")
+print("~~THIS MODEL HELPS PREDICTING PROFIT FOR YOUR RESTAURAUNT OVER A AREA WITH CERTAIN POPULATION~~")
 print()
 
-X=int(input("PLEASE ENTER THE POPULATION OF YOUR DESAIRED AREA:"))
+X=int(input("PLEASE ENTER THE POPULATION OF YOUR DESIRED AREA:"))
 print()
 profit=model(X)
 
 print(f"FOR AN AREA WITH POPULATION {X}") 
 print()
 
-print(f"THE PREDECTED PROFIT WOULD BE NEARLY {round(profit)}$")
+print(f"THE PREDICTED PROFIT WOULD BE NEARLY {round(profit)}$")
 print()
 
 print("-------------------------------------(.)-------------------------------------")
