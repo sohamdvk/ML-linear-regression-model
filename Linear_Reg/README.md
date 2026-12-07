@@ -60,7 +60,7 @@ THE PREDICTED PROFIT WOULD BE NEARLY 46783$
 
 ```
 ├── main.py                # cost, gradient, gradient descent and prediction
-├── restraunt_dataset.py   # training data (97 cities)
+├── restauraunt_dataset.py   # training data (97 cities)
 ├── images/
 │   ├── scatter_plot.png
 │   └── gradient_descent.png
