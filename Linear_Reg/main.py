@@ -1,6 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
-from Linear_Reg.restauraunt_dataset import x_train, y_train
+from restauraunt_dataset import x_train, y_train
 
 #plt.scatter(x_train,y_train, marker="o",c="r")
 #plt.title("profit vs population per city")
